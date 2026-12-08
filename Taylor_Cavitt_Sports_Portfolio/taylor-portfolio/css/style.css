@@ -1,0 +1,77 @@
+/* Taylor Cavitt | Portfolio | December 8, 2026 */
+:root { --ink:#172c2b; --green:#173d39; --paper:#f7f5ef; --accent:#e8c95f; --muted:#526561; }
+* { box-sizing:border-box; }
+body { margin:0; font: 1rem/1.65 system-ui, sans-serif; color:var(--ink); background:var(--paper); }
+a { color:#245e55; }
+a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visible, select:focus-visible, video:focus-visible { outline:3px solid #bd6500; outline-offset:4px; }
+.skip { position:absolute; left:1rem; top:-6rem; background:white; padding:.75rem; z-index:5; }
+.skip:focus { top:1rem; }
+.wrap { width:min(1120px, calc(100% - 2rem)); margin-inline:auto; }
+.site-header { background:var(--green); color:white; }
+.nav-wrap { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; padding:1rem 0; gap:.75rem; }
+.brand { color:white; font-weight:800; text-decoration:none; letter-spacing:.04em; }
+.brand img { width:34px; height:34px; vertical-align:middle; margin-right:.55rem; }
+.menu-toggle { display:none; background:transparent; color:white; border:1px solid #b8cbc2; border-radius:6px; padding:.55rem .8rem; font:inherit; cursor:pointer; }
+.nav-list { display:flex; flex-direction:column; list-style:none; margin:0; padding:0; gap:.35rem; }
+nav { width:100%; }
+nav a { display:block; color:white; text-decoration:none; padding:.55rem .8rem; border-radius:6px; }
+nav a:hover, nav a:focus-visible, nav a[aria-current=page] { background:#e8c95f; color:#172c2b; }
+.js .menu-toggle { display:block; }
+.js nav:not(.open) { display:none; }
+.hero { background:linear-gradient(125deg,#173d39,#285b50); color:white; padding:3.8rem 0; }
+.hero-grid { display:grid; gap:2rem; align-items:center; }
+.eyebrow { font-weight:750; font-size:.78rem; letter-spacing:.16em; text-transform:uppercase; color:inherit; }
+.hero .eyebrow { color:#e8c95f; }
+h1,h2,h3 { line-height:1.15; margin:0 0 .75rem; }
+h1 { font-size:clamp(2.5rem,6vw,4.7rem); letter-spacing:-.045em; }
+h2 { font-size:clamp(1.6rem,3vw,2.35rem); letter-spacing:-.025em; }
+h3 { font-size:1.25rem; }
+p { margin:0 0 1rem; }
+.hero p { max-width:55ch; color:#edf5ef; }
+.hero-art { width:100%; border-radius:16px; display:block; }
+.button, button[type=submit] { display:inline-block; background:#e8c95f; color:#172c2b; font:inherit; font-weight:750; text-decoration:none; padding:.75rem 1.1rem; border:0; border-radius:7px; cursor:pointer; }
+.button:hover,button[type=submit]:hover { background:#f6dc83; }
+.section { padding:3rem 0; }
+.section + .section { border-top:1px solid #d9ded5; }
+.section-intro { color:var(--muted); max-width:68ch; }
+.sports-gallery { display:grid; grid-template-columns:1fr; gap:20px; }
+.sports-card { margin:0; background:white; border-radius:12px; overflow:hidden; box-shadow:0 4px 8px rgba(0,0,0,.12); transition:box-shadow .3s ease; }
+.sports-card:hover,.sports-card:focus-within { box-shadow:0 6px 12px rgba(0,0,0,.25); }
+.sports-card img { width:100%; display:block; aspect-ratio:8/5; object-fit:cover; }
+.sports-card figcaption { padding:1rem; }
+.sports-card a { font-weight:700; }
+.sports-card a:focus-visible { outline:3px solid #bd6500; outline-offset:3px; }
+.two-grid { display:grid; gap:1.5rem; }
+.panel { background:white; padding:1.5rem; border:1px solid #dce2d9; border-radius:12px; }
+.panel ul { padding-left:1.2rem; }
+.table-wrap { overflow-x:auto; }
+table { width:100%; border-collapse:collapse; background:white; }
+caption { text-align:left; font-weight:700; padding:.6rem 0; }
+th,td { text-align:left; padding:.85rem; border-bottom:1px solid #dce2d9; }
+thead { background:var(--green); color:white; }
+tbody tr:nth-child(even) { background:#e7eee8; }
+form { display:grid; gap:.6rem; }
+label { font-weight:650; }
+input, textarea, select { width:100%; box-sizing:border-box; padding:.75rem; font:inherit; color:var(--ink); border:1px solid #879890; border-radius:6px; background:white; margin-bottom:.55rem; }
+textarea { min-height:120px; resize:vertical; }
+form button { justify-self:start; }
+.note { font-size:.9rem; color:var(--muted); }
+video { display:block; width:100%; max-width:900px; border-radius:12px; background:#172c2b; }
+details { margin-top:1rem; padding:1rem; background:white; border-radius:8px; }
+summary { cursor:pointer; font-weight:700; }
+.site-footer { background:#173d39; color:white; padding:1.5rem 0; }
+.site-footer p { margin:.2rem 0; }
+.site-footer a { color:#f6dc83; }
+@media (min-width:768px) {
+ .sports-gallery { grid-template-columns:repeat(2,1fr); }
+ .hero-grid,.two-grid { grid-template-columns:repeat(2,1fr); }
+ .js .menu-toggle { display:none; }
+ .js nav:not(.open),nav { display:block; width:auto; }
+ .nav-list { flex-direction:row; }
+}
+@media (min-width:1024px) {
+ .sports-gallery { grid-template-columns:repeat(3,1fr); }
+ .hero { padding:5rem 0; }
+ .sports-card { box-shadow:0 5px 12px rgba(0,0,0,.14); }
+}
+@media (prefers-reduced-motion:reduce) { *,*::before,*::after { transition:none!important; scroll-behavior:auto!important; } }
